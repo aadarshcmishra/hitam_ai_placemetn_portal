@@ -1,0 +1,5 @@
+{
+  "name": "HITAM.ai Placement Portal",
+  "description": "A centralized, AI-powered placement platform for HITAM students. Features resume parsing, intelligent job matching, and a unified drive dashboard.",
+  "requestFramePermissions": []
+}
